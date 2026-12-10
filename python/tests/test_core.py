@@ -11,10 +11,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from telequick_agents import auth, g711, webhooks, wire  # noqa: E402
-from telequick_agents.agent import Call  # noqa: E402
-from telequick_agents.connection import MediaConnection  # noqa: E402
-from telequick_agents.transport import WebTransportConfig, WebTransportSession  # noqa: E402
+from firstbytefast_agents import auth, g711, webhooks, wire  # noqa: E402
+from firstbytefast_agents.agent import Call  # noqa: E402
+from firstbytefast_agents.connection import MediaConnection  # noqa: E402
+from firstbytefast_agents.transport import WebTransportConfig, WebTransportSession  # noqa: E402
 
 
 def cfg(call_id=0, **kw):
@@ -96,7 +96,7 @@ class TestSessionSeam(unittest.IsolatedAsyncioTestCase):
         sess = WebTransportSession(
             cfg(call_id=7), send_datagram=sent_dgs.append, send_stream=sent_ctrl.append
         )
-        from telequick_agents.types import JobAssign
+        from firstbytefast_agents.types import JobAssign
 
         call = Call(JobAssign(call_id=7, caller_number="+15550001111"), sess)
 

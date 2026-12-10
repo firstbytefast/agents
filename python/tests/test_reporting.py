@@ -9,7 +9,7 @@ than trusting the call to "work".
 import json
 import unittest
 
-from telequick_agents.transport import WebTransportConfig, WebTransportSession
+from firstbytefast_agents.transport import WebTransportConfig, WebTransportSession
 
 
 def _session():

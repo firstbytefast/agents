@@ -7,7 +7,7 @@ session to `/media/<app_key>`, open the control bidi stream, and pump events
 into `MediaConnection.on_datagram` / `on_control` while exposing
 `send_datagram` / `send_stream`.
 
-Needs the `quic` extra (`pip install 'telequick-agents[quic]'`) and a
+Needs the `quic` extra (`pip install 'firstbytefast-agents[quic]'`) and a
 live engine `/media/` handler (see ENGINE_MEDIA_HANDLER.md). aioquic is imported
 lazily so the rest of the package imports without it.
 
@@ -51,7 +51,7 @@ async def media_connection(
         from aioquic.quic.events import ProtocolNegotiated
     except ImportError as e:  # pragma: no cover
         raise RuntimeError(
-            "install the 'quic' extra: pip install 'telequick-agents[quic]'"
+            "install the 'quic' extra: pip install 'firstbytefast-agents[quic]'"
         ) from e
 
     path = f"/media/{cfg.app_key}"

@@ -3,8 +3,8 @@
 //! Run your own voice agent process against real phone calls over the
 //! TeleQuick QUIC media plane. One outbound QUIC/WebTransport session (no
 //! inbound ports), HMAC auth with your media app key/secret, one [`Call`] per
-//! routed phone call. The Rust sibling of the Python `telequick-agents`,
-//! TypeScript `@telequick/agents` and Go `github.com/telequick/agents`
+//! routed phone call. The Rust sibling of the Python `firstbytefast-agents`,
+//! TypeScript `@firstbytefast/agents` and Go `github.com/telequick/agents`
 //! packages — same wire protocol, same handshake, same `serve(handler)` shape.
 //!
 //! ```no_run

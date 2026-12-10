@@ -2,7 +2,7 @@
  * TeleQuick agent-transport wire protocol (TypeScript).
  *
  * Two lanes over one WebTransport/QUIC session (frozen spec, byte-identical to
- * the Python `telequick_agents.wire` and the engine's media handler):
+ * the Python `firstbytefast_agents.wire` and the engine's media handler):
  *
  *   MEDIA — WebTransport datagrams. Fixed 6-byte header + payload:
  *       version(1) type(1) call_id(2, BE) seq(2, BE) | payload

@@ -7,9 +7,9 @@ Two halves, mirroring what a Twilio/Plivo/Telnyx/Vapi SDK gives you:
   arrives as a :class:`Call` with pcm16 audio in both directions.
 * **Control plane** — :class:`TeleQuickAPI` invokes management operations
   (originate calls, provision media credentials, register webhooks) with an
-  ``mpk_`` API key; :mod:`telequick_agents.webhooks` verifies deliveries.
+  ``mpk_`` API key; :mod:`firstbytefast_agents.webhooks` verifies deliveries.
 
-See the provider starters in ``telequick-examples`` for drop-in ports of each
+See the provider starters in the ``firstbytefast/examples`` repo for drop-in ports of each
 vendor's official sample app.
 """
 
