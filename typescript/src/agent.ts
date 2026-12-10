@@ -5,7 +5,7 @@
  * authenticates with your media app key/secret, registers under `agentName`, and
  * gets a `Call` for every phone call the platform routes to it:
  *
- *     import { AgentConfig, serve } from "@telequick/agents";
+ *     import { AgentConfig, serve } from "@firstbytefast/agents";
  *
  *     await serve(async (call) => {
  *       console.log("call from", call.callerNumber);

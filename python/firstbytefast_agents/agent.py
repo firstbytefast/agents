@@ -6,7 +6,7 @@ media app key/secret, registers under ``agent_name``, and gets a ``Call`` for
 every phone call the platform routes to it:
 
     import asyncio
-    from telequick_agents import AgentConfig, serve
+    from firstbytefast_agents import AgentConfig, serve
 
     async def handler(call):
         print("call from", call.caller_number)

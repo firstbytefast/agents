@@ -3,8 +3,8 @@
 // plane. One outbound QUIC/WebTransport session (no inbound ports), HMAC auth
 // with your media app key/secret, one Call per routed phone call.
 //
-// It is the Go sibling of the Python `telequick-agents` and TypeScript
-// `@telequick/agents` packages — same wire protocol, same handshake, same
+// It is the Go sibling of the Python `firstbytefast-agents` and TypeScript
+// `@firstbytefast/agents` packages — same wire protocol, same handshake, same
 // Serve(handler) shape.
 package agents
 

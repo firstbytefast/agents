@@ -3,7 +3,7 @@
 TeleQuick external-agent SDK for **Rust** — run your own voice agent process
 against real phone calls over the TeleQuick QUIC media plane. The Rust sibling
 of the Python [`telequick-agents`](../python), TypeScript
-[`@telequick/agents`](../typescript) and Go
+[`@firstbytefast/agents`](../typescript) and Go
 [`github.com/telequick/agents`](../go) packages: same wire protocol, same
 handshake, same `serve(handler)` shape.
 

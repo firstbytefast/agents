@@ -1,12 +1,12 @@
-# @telequick/agents
+# @firstbytefast/agents
 
 TeleQuick external-agent SDK for **TypeScript** — run your own voice agent
 process against real phone calls over the TeleQuick QUIC media plane. The
-TypeScript sibling of the Python [`telequick-agents`](../python)
+TypeScript sibling of the Python [`firstbytefast-agents`](../python)
 package: same wire protocol, same handshake, same `serve(handler)` shape.
 
 ```ts
-import { AgentConfig, serve, type Call } from "@telequick/agents";
+import { AgentConfig, serve, type Call } from "@firstbytefast/agents";
 
 async function handler(call: Call): Promise<void> {
   console.log("call from", call.callerNumber);
@@ -34,12 +34,8 @@ await serve(handler, AgentConfig.fromEnv({ agentName: "salesbot" }), {
 ## Install
 
 ```bash
-npm install https://artifacts.clutchcall.dev/npm/tarballs/telequick-agents-0.3.0.tgz \
-            @fails-components/webtransport
+npm install @firstbytefast/agents @fails-components/webtransport
 ```
-
-The SDK is served from our package origin (`artifacts.clutchcall.dev`), not
-npmjs; its deps still resolve from npmjs as normal.
 
 `@fails-components/webtransport` is the native QUIC/WebTransport client for Node
 (Node has no built-in one); it is an optional peer. Node 20+.
